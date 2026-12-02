@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo">DevPortfolio</h2>
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menuBtn">☰</button>
+        </nav>
+        
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <P class="welcome">WELCOME TO MY PORTFOLIO</P>
+            <h1>Hello, I'm a <span>Web Developer</span></h1>
+            <p>
+                I create modern, responsive websites and user-friendly websites for businesses and individuals.
+            </p>
+            <a href="#contact" class="btn">Hire Me</a>
+            <a href="#about" class="btn outline">Learn More</a>
+       
+        </div>
+    </section>
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <P>
+            I am a passionate web developer who enjoys building websites using HTML,CSS,JavaScript.
+            My goal is to turn ideas into digital experiences.
+        </P>
+    </section>
+    <section id="services"class ="section"> 
+        <h2> My Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Beautiful and Modern website design</p>
+                <p>Responsive websites using Modern technologies.</p>
+            </div>
+            <div class="card">
+                <h3>Website Maintenance</h3>
+                <p>
+                    Updating, fixing and improving websites.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    
+</section>
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="response"></p>
+</section>
+<footer>
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
